@@ -46,8 +46,9 @@ in 2013.
  ![Burned](burned.png) | 1[NBI](nbi04.png) | ![NBI](nbi11.png)
 
  Overview and Delta NBR | 2013-04-23 | 2013-11-17
- [[ overview.png | width=100px ]] | [[ true04.png | width=100px ]] [[ true11.png | width=100px ]]
- [[ burned.png | width=100px ]] [[ nbi04.png | width=100px ]] | [[ nbi11.png | width=100px ]]
+ --- | --- | ---
+ [[ overview.png | width=100px ]] | [[ true04.png | width=100px ]] | [[ true11.png | width=100px ]]
+ [[ burned.png | width=100px ]] | [[ nbi04.png | width=100px ]] | [[ nbi11.png | width=100px ]]
 
 A comparison with the MODIS MCD45A Burned area product does not show a
 strong correlation with areas with High Delta NBR.  This is
