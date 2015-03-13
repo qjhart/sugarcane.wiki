@@ -39,16 +39,10 @@ chosen as it has the highest variation in the DeltaNBR, and shows
 fields that are both being harvested and fields that are growing back
 in 2013.
 
-
  Overview and Delta NBR | 2013-04-23 | 2013-11-17
  --- | --- | ---
- ![Overview](overview.png) | ![True Color](true04.png) | ![True Color](true11.png)
- ![Burned](burned.png) | 1[NBI](nbi04.png) | ![NBI](nbi11.png)
-
- Overview and Delta NBR | 2013-04-23 | 2013-11-17
- --- | --- | ---
- [[ overview.png | width=100px ]] | [[ true04.png | width=100px ]] | [[ true11.png | width=100px ]]
- [[ burned.png | width=100px ]] | [[ nbi04.png | width=100px ]] | [[ nbi11.png | width=100px ]]
+ [[ overview.png | width=20px ]] | [[ true04.png | width=200px ]] | [[ true11.png | width=200px ]]
+ [[ burned.png | width=200px ]] | [[ nbi04.png | width=200px ]] | [[ nbi11.png | width=200px ]]
 
 A comparison with the MODIS MCD45A Burned area product does not show a
 strong correlation with areas with High Delta NBR.  This is
@@ -60,21 +54,23 @@ region.  Only a small subset of the High Delta NBR areas are included,
 and the MCD45A product also identifies areas for which the delta NBR
 is low, (Eg in the lower left of the image.)
 
- [[ fusion.png | width=100px ]] | [[ burn_mosaic.png | width=100px ]] | [[ burn_mosaic_fields.png | width=100px ]]
+ Fields | Burns | Composite
+ --- | --- | ---
+ [[ fusion.png | width=200px ]] | [[ burn_mosaic.png | width=200px ]] | [[ burn_mosaic_fields.png | width=200px ]]
 
 ## Example from one Field
 
-The before burning data is Jun18th, and the Post date is July 4th.
+The before burning data is Jun 18th, and the Post date is July 4th.
 Although we see a difference in the brightness of the fields post
 harvest, the normalized versions do not show much difference.  This
 seems to indicate that we are not seeing the difference between a
 harvested and burned field.  If we jump to September 6th, we see the
 color of the fields become similar.  I think what are seeing in this
-case is maybe a defoiliant (or lack of water) in Jun prior to Harvest.
+case is maybe a defoliant (or lack of water) in Jun prior to Harvest.
 
 
  Date | True Color (432) | False Color (752) | NBR
  --- | --- | --- | ---
- 06-18 | [[ true-06-18.png | width=100px ]] | [[ fc-06-18.png | width=100px ]] | [[nbr-06-18.png | width=100px ]] 
- 07-04 | [[ true-07-04.png | width=100px ]] | [[ fc-07-04.png | width=100px ]] | [[nbr-07-04.png | width=100px ]] 
- 09-06 | [[ true-09-06.png | width=100px ]] | [[ fc-09-06.png | width=100px ]] | [[nbr-09-06.png | width=100px ]] 
+ 06-18 | [[ true-06-18.png | width=200px ]] | [[ fc-06-18.png | width=200px ]] | [[nbr-06-18.png | width=200px ]] 
+ 07-04 | [[ true-07-04.png | width=200px ]] | [[ fc-07-04.png | width=200px ]] | [[nbr-07-04.png | width=200px ]] 
+ 09-06 | [[ true-09-06.png | width=200px ]] | [[ fc-09-06.png | width=200px ]] | [[nbr-09-06.png | width=200px ]] 
