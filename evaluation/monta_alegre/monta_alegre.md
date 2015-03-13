@@ -41,7 +41,7 @@ in 2013.
 
  Overview and Delta NBR | 2013-04-23 | 2013-11-17
  --- | --- | ---
- [[ overview.png | width=20px ]] | [[ true04.png | width=200px ]] | [[ true11.png | width=200px ]]
+ [[ overview.png | width=200px ]] | [[ true04.png | width=200px ]] | [[ true11.png | width=200px ]]
  [[ burned.png | width=200px ]] | [[ nbi04.png | width=200px ]] | [[ nbi11.png | width=200px ]]
 
 A comparison with the MODIS MCD45A Burned area product does not show a
