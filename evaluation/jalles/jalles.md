@@ -6,10 +6,10 @@ UCD was asked to investigate the extent of particular sugarcane fields
 for Jalles Machado, as the MODIS evaluation potentially suggested
 burning outside of the designated fields.
 
-Evaluation of the area apparentally shows an uncontrolled fire to the
+Evaluation of the area apparently shows an uncontrolled fire to the
 north of the fields of interest.  The fire is estimated at 10-15 sq
 km, through an area that is more hilly, with some native vegetation.
-That fire occured at approximately the same time as some of the fields
+That fire occurred at approximately the same time as some of the fields
 identified as burned also burned.
 
 ## Introduction
@@ -27,35 +27,53 @@ The following request was given to UCD.
 > was filed by a motorist travelling near the farms.  We want to make
 > sure there is no history to their claim.
 
-[[ overview.png | height = 100px ]]
+![Overview](overview.png)
+*Figure 1.* MODIS burns
 
 ## Landsat8 Investigation
 
 Landsat 8 imagery was used to investigate the area before and after
-the detected burn. *Figure 1.* Shows the fields of interest with a
+the detected burn. *Figure 2.* Shows the fields of interest with a
 false color Landsat image right before the burn.
 
- --- |
- [[over.png | height= 100px ]] |
- *Figure 1.* Location of Fields |
+![Fields](over.png)
+*Figure 2.* Location of Fields
 
-*Figures 2. and 3.* Show the same image, without the superimposed
+*Figures 3. and 4.* Show the same image, without the superimposed
  fields, for the time before and after the fire.  This false color
  image uses (SWIR) for red, (NIR) for green, and (RED) for blue.  In
  this configuration, vegetation appears green, soil brown, and burned
  area dark and purplish.  Examination of these images already give a
- good indication of the fire that occured and it's extent.
+ good indication of the fire that occurred and it's extent.
 
- [[pre.png | height= 100px ]] |
- *Figure 2.* Prefire false Color image |
+![Prefire](pre.png)
+*Figure 3.* Prefire false Color image
 
- [[post.png | height= 100px ]] |
- *Figure 3.* Prefire false Color image |
+![Postfire](post.png)
+*Figure 4.* Postfire false Color image
 
-*Figures 4. and 5.* Show the normalized burn index (NBI) for the same
+*Figures 5. and 6.* Show the normalized burn index (NBI) for the same
  region and the same times.  NBI is a normalized relationship between
  the SWIR and the NIR Landsat bands.  This relationship shows areas
- that are likely to have been burned.  The 
+ that are likely to have been burned.  Typically, the index is
+ composed to show fire scars as dark.
+
+![Prefire NBI](pre_nbi.png)
+*Figure 5.* Prefire NBI
+
+![Postfire NBI](post_nbi.png)
+*Figure 6.* Postfire NBI
+
+Finally, *Figures 7. and 8.* show the difference between these NBI
+values.  The darker area for the fire is not an indication of a more
+severe burn necessarily, as the area started out greener, with a
+higher NBI.
+
+![BARC](w_barc.png)
+*Figure 7.* NBI Difference
+
+![BARC](w_barc_fields.png)
+*Figure 8.* NBI Difference with fields
 
 
 
