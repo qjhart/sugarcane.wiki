@@ -49,14 +49,26 @@ Table P.2 shows the two countries, and the States involved in processing.  São 
 
 *Table P.2:* Countries and States included in sugarcane field processing.
 
- Country |       State       | Fields                                                          
- --- | ------------------ | -------                                                       
- BRA | Goiás              |   3476                                                         
- BRA | Mato Grosso        |     70                                                         
- BRA | Mato Grosso do Sul |   2528                                                         
- BRA | Minas Gerais       |  17179                                                         
- BRA | Paraná             |   6116                                                         
- BRA | São Paulo          | 104037                                                         
- CRI | Guanacaste         |   1467           
+ Country |       State       | Fields
+ --- | ------------------ | -------
+ BRA | Goiás              |   3476
+ BRA | Mato Grosso        |     70
+ BRA | Mato Grosso do Sul |   2528
+ BRA | Minas Gerais       |  17179
+ BRA | Paraná             |   6116
+ BRA | São Paulo          | 104037
+ CRI | Guanacaste         |   1467
 
-These included 4 seperate MODIS tiles that were included in the processing. 
+These included 4 seperate MODIS tiles that were included in the
+processing.  The MODIS tile extents, country and State boundaries, and
+boundaries of the individual processing requests are shown in Figures
+P.1 and P.2.
+
+ [[ bra.png | width=200px ]]
+ | --- |
+ *Figure P.1:* Brazil Processing Overview
+
+[[ cri.png | width=200px ]]
+ | --- |
+ *Figure P.2:* Costa Rica Processing Overview
+
