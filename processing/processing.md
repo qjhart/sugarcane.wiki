@@ -64,11 +64,11 @@ processing.  The MODIS tile extents, country and State boundaries, and
 boundaries of the individual processing requests are shown in Figures
 P.1 and P.2.
 
- [[ bra.png | width=450px ]] |
+ [[ bra.png | width=700px ]] |
  --- |
  *Figure P.1:* Brazil Processing Overview |
 
- [[ cri.png | width=450px ]] |
+ [[ cri.png | width=700px ]] |
  --- |
  *Figure P.2:* Costa Rica Processing Overview |
 
