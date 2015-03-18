@@ -31,7 +31,7 @@ Landsat 8 imagery was used to investigate the area before and after
 the detected burn. *Figure 2.* Shows the fields of interest with a
 false color Landsat image right before the burn.
 
- [[ evaluation/jalles/overview.png | width=400px ]] | [[ evaluation/jalles/over.png | width=400px ]]
+ [[ overview.png | width=400px ]] | [[ evaluation/jalles/over.png | width=400px ]]
  --- | ---
  *Figure 1.* MODIS burns | *Figure 2.* Location of Fields
 
