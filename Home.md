@@ -15,11 +15,11 @@ We developed core processing for the sugarcane fields, and provided data to CARB
 
 We have provided the source code for the project, in an open repository (https://github.com/qjhart/sugarcane). The code is executed primarily in PostGIS, and open source spatial database; and Grass, an open source GIS tool which is used to process the raster imagery.  The repository includes all the code needed to create and maintain the GRASS database, and to process the requests and create the output KML summarizations.
 
-Further information is available for the [Application](Application)
+Further information is available for the [Application Development](Application Development)
 
 ## Automated Report Generation
 
-We have delivered burn summary maps, allowing CARB will be able to process incoming request in-house.  However, we continued to support automated summary generation to allow CARB the ability to compare their results with UC Davis results.  More detailed information regarding can be found regarding the [Automated Report Generation](automated report generation).
+We have delivered burn summary maps, allowing CARB will be able to process incoming request in-house.  However, we continued to support automated summary generation to allow CARB the ability to compare their results with UC Davis results.  More detailed information regarding can be found regarding the [Automated Report Generation](Automated Report Generation).
 
 ### Deliverables
 * CARB submitted a number of new sugarcane fields in a mutually agreeable format.   UCD processed the fields and returned automatically generated reports in the form of KML files.
