@@ -34,7 +34,7 @@ most regions, particularly as compared to 2014.
 
 *Figure H.1* Changes in burning by year 
 
-![Figure H.1](by_year.png)
+[[historical/by_year.png]]
 
 ## Timing of Burning
 
@@ -61,7 +61,7 @@ mechanization.
 
 *Figure H.2* Example changes in seasonal burning practices.
 
- ![Figure H.2a](sao_paulo.png) |  ![Figure H.2b](costa_rica.png)
+ [[ historical/sao_paulo.png ]] |  [[ historical/costa_rica.png ]]
  --- | ---
  São Paulo | Costa Rica
 
