@@ -38,36 +38,19 @@ We provided Burned Area Summary map for years 2011,2012, 2013, and 2014, for the
 UC Davis supported a number of expanded evaluation of the generated results.  In particular, to support CARB’s burned area claims, UC Davis compared MODIS derived product to similar products derived from higher resolution imagery, most notably Landsat 7 and Landsat 8.   UC Davis provided evaluation as requested.
 
 #### Deliverables:
-* UC Davis will provide extended evaluation support if required by CARB for the purposes of validating CARB’s original Burn summary evaluations.
-* UC Davis will include higher resolution imagery and value added products to support or moderate CARB’s original MODIS based assessment
-* UC Davis will include some textual content for these evaluations.
+UC Davis provided three extended evaluation support reports.
+
+* [Destilaria Alcidia](Destilaria Alcidia)
+* [Jalles Machado](Jalles Machado)
+* [Monta Alegre](Monta Alegre)
+
+These were supplied to CARB for the purposes of validating CARB’s original Burn summary evaluations.  They included higher resolution imagery and value added products to support or moderate CARB’s original MODIS based assessment, and a description of the processes used
 
 ## Cloud-based Processing Evaluation
 UC Davis will investigate additional cloud-based processing environments for alternative evaluation methods of burned area detection.  The advantage of using a cloud based solution is that it eliminates the current requirement of locally processing satellite data, which is a burden for continued efforts by CARB.  Additionally, it provides a path to updating the processing methodology for new satellite sourced data.  UC Davis will investigate Google’s Earth Engine processing environment as potential platform for new detection methodologies.
-Deliverables:
-UC Davis will investigate Earth Engine as a potential platform for sugar-cane burning detection.
-UC Davis will include some higher resolution (eg. Landsat) imagery in it’s investigations.
-UC Davis will investigate potential scripting methods to automate the evaluation. 
-Notes:
-UC Davis will investigate alternative platforms if any alternative viable solutions become apparent.
 
+## Deliverables:
+* UC Davis will investigate Earth Engine as a potential platform for sugar-cane burning detection.
+* UC Davis will include some higher resolution (eg. Landsat) imagery in it’s investigations.
+* UC Davis will investigate potential scripting methods to automate the evaluation. 
 
-
-
-
-
-# Methodology Overview
-
-Get Field List
-Verify the fields are correct
-Get a map of what was burned
-Determine which fields were burned
-Summarize the total number of fields
-Compare to reported values
-Adjust appropriately
-
-
-
-## Original Proposal
-
-## Proposal Update
