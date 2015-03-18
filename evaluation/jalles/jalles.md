@@ -31,7 +31,7 @@ Landsat 8 imagery was used to investigate the area before and after
 the detected burn. *Figure 2.* Shows the fields of interest with a
 false color Landsat image right before the burn.
 
- [[ overview.png | width=400px ]] | [[ evaluation/jalles/over.png | width=400px ]]
+ [[ overview.png | width=400px ]] | [[ over.png | width=400px ]]
  --- | ---
  *Figure 1.* MODIS burns | *Figure 2.* Location of Fields
 
@@ -42,7 +42,7 @@ false color Landsat image right before the burn.
  area dark and purplish.  Examination of these images already give a
  good indication of the fire that occurred and it's extent.
 
- [[ evaluation/jalles/pre.png  | width=400px ]] | [[ evaluation/jalles/post.png  | width=400px ]]
+ [[ pre.png  | width=400px ]] | [[ post.png  | width=400px ]]
  --- | ---
  *Figure 3.* Prefire false Color image | *Figure 4.* Postfire false Color image
 
@@ -52,7 +52,7 @@ false color Landsat image right before the burn.
  that are likely to have been burned.  Typically, the index is
  composed to show fire scars as dark.
 
- [[ evaluation/jalles/pre_nbi.png | width=400px ]] | [[ evaluation/jalles/post_nbi.png | width=400px ]]
+ [[ pre_nbi.png | width=400px ]] | [[ post_nbi.png | width=400px ]]
  --- | ---
  *Figure 5.* Prefire NBI | *Figure 6.* Postfire NBI
 
@@ -61,7 +61,7 @@ values.  The darker area for the fire is not an indication of a more
 severe burn necessarily, as the area started out greener, with a
 higher NBI.
 
- [[ evaluation/jalles/w_barc.png | width=400px ]] | [[ evaluation/jalles/w_barc_fields.png | width=400px ]]
+ [[ w_barc.png | width=400px ]] | [[ w_barc_fields.png | width=400px ]]
  --- | ---
  *Figure 7.* NBI Difference | *Figure 8.* NBI Difference with fields
 
