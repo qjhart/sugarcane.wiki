@@ -1,7 +1,5 @@
 # Jalles Machado
 
-## Excecutive Summary
-
 UCD was asked to investigate the extent of particular sugarcane fields
 for Jalles Machado, as the MODIS evaluation potentially suggested
 burning outside of the designated fields.
@@ -27,17 +25,15 @@ The following request was given to UCD.
 > was filed by a motorist travelling near the farms.  We want to make
 > sure there is no history to their claim.
 
-![Overview](overview.png)
-*Figure 1.* MODIS burns
-
 ## Landsat8 Investigation
 
 Landsat 8 imagery was used to investigate the area before and after
 the detected burn. *Figure 2.* Shows the fields of interest with a
 false color Landsat image right before the burn.
 
-![Fields](over.png)
-*Figure 2.* Location of Fields
+ [[ evaluation/jalles/overview.png | width=400px ]] | [[ evaluation/jalles/over.png | width=400px ]]
+ --- | ---
+ *Figure 1.* MODIS burns | *Figure 2.* Location of Fields
 
 *Figures 3. and 4.* Show the same image, without the superimposed
  fields, for the time before and after the fire.  This false color
@@ -46,11 +42,9 @@ false color Landsat image right before the burn.
  area dark and purplish.  Examination of these images already give a
  good indication of the fire that occurred and it's extent.
 
-![Prefire](pre.png)
-*Figure 3.* Prefire false Color image
-
-![Postfire](post.png)
-*Figure 4.* Postfire false Color image
+ [[ evaluation/jalles/pre.png  | width=400px ]] | [[ evaluation/jalles/post.png  | width=400px ]]
+ --- | ---
+ *Figure 3.* Prefire false Color image | *Figure 4.* Postfire false Color image
 
 *Figures 5. and 6.* Show the normalized burn index (NBI) for the same
  region and the same times.  NBI is a normalized relationship between
@@ -58,22 +52,18 @@ false color Landsat image right before the burn.
  that are likely to have been burned.  Typically, the index is
  composed to show fire scars as dark.
 
-![Prefire NBI](pre_nbi.png)
-*Figure 5.* Prefire NBI
-
-![Postfire NBI](post_nbi.png)
-*Figure 6.* Postfire NBI
+ [[ evaluation/jalles/pre_nbi.png | width=400px ]] | [[ evaluation/jalles/post_nbi.png | width=400px ]]
+ --- | ---
+ *Figure 5.* Prefire NBI | *Figure 6.* Postfire NBI
 
 Finally, *Figures 7. and 8.* show the difference between these NBI
 values.  The darker area for the fire is not an indication of a more
 severe burn necessarily, as the area started out greener, with a
 higher NBI.
 
-![BARC](w_barc.png)
-*Figure 7.* NBI Difference
-
-![BARC](w_barc_fields.png)
-*Figure 8.* NBI Difference with fields
+ [[ evaluation/jalles/w_barc.png | width=400px ]] | [[ evaluation/jalles/w_barc_fields.png | width=400px ]]
+ --- | ---
+ *Figure 7.* NBI Difference | *Figure 8.* NBI Difference with fields
 
 
 
