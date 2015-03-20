@@ -47,10 +47,10 @@ UC Davis provided three extended evaluation support reports.
 These were supplied to CARB for the purposes of validating CARB’s original Burn summary evaluations.  They included higher resolution imagery and value added products to support or moderate CARB’s original MODIS based assessment, and a description of the processes used
 
 ## Cloud-based Processing Evaluation
-UC Davis will investigate additional cloud-based processing environments for alternative evaluation methods of burned area detection.  The advantage of using a cloud based solution is that it eliminates the current requirement of locally processing satellite data, which is a burden for continued efforts by CARB.  Additionally, it provides a path to updating the processing methodology for new satellite sourced data.  UC Davis will investigate Google’s Earth Engine processing environment as potential platform for new detection methodologies.
+UC Davis investigated a cloud-based (*Google Earth Engine*) evaluation methods of burned area detection.  This solution would eliminate the current requirement of locally processing satellite data, which is a potential burden for continued efforts by CARB.  Additionally, the procedure began the process of updating the methodology for new satellite source data, *Landsat 8*.  Additional information is available in the [Landsat Processing](Landsat Processing) section.
 
 ## Deliverables:
-* UC Davis will investigate Earth Engine as a potential platform for sugar-cane burning detection.
-* UC Davis will include some higher resolution (eg. Landsat) imagery in it’s investigations.
-* UC Davis will investigate potential scripting methods to automate the evaluation. 
+* UC Davis investigated Earth Engine as a potential platform for sugar-cane burning detection.
+* UC Davis developed an initial processing methodology using Landsat 8 imagery in burned area detections.
+* UC Davis developed a number of scripts to automate the processing of new field investigations.
 
