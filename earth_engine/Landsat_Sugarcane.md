@@ -21,7 +21,7 @@ The following images show some example farms and burning.
 
  Overview | Fields | MODIS Burns
  --- | --- | ---
- ![overview](costa_rica.png) | ![fields](costa_rica_farms.png) | ![modis](costa_rica_modis.png)
+ ![overview](earth_engine/costa_rica.png) | ![fields](costa_rica_farms.png) | ![modis](costa_rica_modis.png)
 
 ## Burned Area Reflectance Classification (BARC).
 
