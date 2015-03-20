@@ -1,16 +1,3 @@
-# Sugarcane Field Burning
-
-The goal of this project is to determine whether certain sugarcane
-fields have been burned in either 2013 or 2014, and compare a
-Landsat-8 based version to a version based on a MODIS burn product.
-
-## Participants
-
-* Quinn Hart <qjhart@ucdavis.edu>
-* Gail Lampinen <gslampinen@ucdavis.edu>
-
-## Background
-
 As part of the Low Carbon Fuel Standard (LCFS) which aims to reduce
 emissions from transporation fuels, California gives carbon credits
 for ethanol produced in Brazil, but the size of these credits is based
@@ -20,8 +7,6 @@ burned.
 Currently, the project uses a monthly MODIS based burn product to
 determine whether or not fields have been burned.  Here we look at
 some simple methods to use LandSAT 8 to preform a similar task.
-
-# Project Overview
 
 In the goal for the project is that AHB will send a set of fields from
 which the sugarcane was harvested.  Along with the shapes, they
@@ -34,9 +19,9 @@ estimations using a simple Burned Area Reflectance Classification
 
 The following images show some example farms and burning.
 
-Overview | Fields | MODIS Burns
---- | --- | ---
-![overview](images/costa_rica.png) | ![fields](images/costa_rica_farms.png) | ![modis](images/costa_rica_modis.png)
+ Overview | Fields | MODIS Burns
+ --- | --- | ---
+ ![overview](costa_rica.png) | ![fields](costa_rica_farms.png) | ![modis](costa_rica_modis.png)
 
 ## Burned Area Reflectance Classification (BARC).
 
@@ -44,8 +29,7 @@ Detecting burns within vegetation areas takes advantage of the large
 spectral differences between green vegetation and burned vegetation,
 especially in the near and short infrared regions.
 
-![Spectral Response to Fire](images/barc_spectral_response.png
- Spectral Response to Fire)
+![Spectral Response to Fire](barc_spectral_response.png Spectral Response to Fire)
 
 The biggest anticipated problem is that the harvesting itself creates
 a large change in BARC, and there are basically two methods of
@@ -61,21 +45,20 @@ changes in the albedo, and doesn't use a single normalized ratio.
 
 ## Proof of concept
 
-This Google EE Workspace  gives a good proof of concept on the procedure.
+The following Google EE Workspaces give a good proof of concept on the procedure. 
 
 * [Brazil](https://earthengine.google.org/#workspace/j6HsQzAUdd-)
 * [Cloudy Brazil](https://earthengine.google.org/#workspace/HAeqK-2kWpI)
 * [Costa Rica](https://earthengine.google.org/#workspace/3-S9Ps46vTK)
 
-
-We can see a fairly strong signal for the burned areas, to the zoomed
+There is a fairly strong signal for the burned areas, to the zoomed
 area.  However, comparisons to other areas are not nearly so clear.
 Most troubling, we see big changes in NBI not only in the clouds but
 in the shadows as well.  This is more tricky to solve.  We can also
 see that the burn scars are pretty ephemeral, and do not last
 very long on the landscape.
 
-# Proposed Application
+# Application
 
 ![Workflow](https://docs.google.com/drawings/d/1LRgGPGZNwkNMlI0MsyWj0LHqSSmok-J7ef0iInevu04/pub?w=960&h=720)
 
@@ -101,8 +84,4 @@ though presumably, not as high as a burned pixel.
 [barc]: http://wiki.landscapetoolbox.org/doku.php/remote_sensing_methods:burned_area_reflectance_classification_barc
 [mcd45a1]: (https://lpdaac.usgs.gov/products/modis_products_table/mcd45a1)
 
-```
-{sql}
-\COPY (with d as (select distinct modis_id,year,east,north,unnest(string_to_array(doys,',')) as day from burned where modis_id='h09v07' and year in (2013,2014)), s as ( select modis_id,year,east,north,string_agg(day,',' order by day) as doys from d group by modis_id,year,east,north) select modis_id,year,doys,st_asKML(boundary) as kml from s join burned_boundary using (east,north)) to ~/h09v07_burned.csv with csv header
-```
 
