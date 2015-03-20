@@ -21,7 +21,7 @@ The following images show some example farms and burning.
 
  Overview | Fields | MODIS Burns
  --- | --- | ---
- ![overview](earth_engine/costa_rica.png) | ![fields](costa_rica_farms.png) | ![modis](costa_rica_modis.png)
+ ![overview](earth_engine/costa_rica.png) | ![fields](earth_engine/costa_rica_farms.png) | ![modis](costa_rica_modis.png)
 
 ## Burned Area Reflectance Classification (BARC).
 
@@ -29,7 +29,7 @@ Detecting burns within vegetation areas takes advantage of the large
 spectral differences between green vegetation and burned vegetation,
 especially in the near and short infrared regions.
 
-![Spectral Response to Fire](barc_spectral_response.png Spectral Response to Fire)
+![Spectral Response to Fire](earth_engine/barc_spectral_response.png Spectral Response to Fire)
 
 The biggest anticipated problem is that the harvesting itself creates
 a large change in BARC, and there are basically two methods of
