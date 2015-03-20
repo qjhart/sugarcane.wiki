@@ -1,5 +1,5 @@
 # Sugarcane Field Burning
-## Final Report Quinn Hart 2015-03-15
+## Executive Summary
 
 This proposal developed an automated method to determine how much sugarcane harvesting was burned as compared to mechanical harvesting.  The basic idea is that sugarcane farm boundaries are input into the system, and the amount of burning over those regions are calculated.  This proposal primarily uses the MODIS burned area product (MCD45A1) as a simple method of determining the amount of burning occurring during the harvesting.
 
