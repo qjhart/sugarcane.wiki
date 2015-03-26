@@ -40,6 +40,11 @@ The tabular format shows for each field, how many pixels overlap that field, and
 
 The burned fields data is basically equivalent to the summary table provided.
 
+## Yearly Field Burn Maps
+
+The automated process works well, but does need to be run with every new set of fields.  An alternative method that was added in the project extension was to provide yearly summary burn maps for large regions of Brazil.  This would allow CARB to directly respond to new field evaluations without the requirement to go through the automated process.  The processing is very similar to the above, however, burned pixels for the entire region are reported.  
+
+In addition, a few modifications where made to the reported burned pixels.  First, the pixel data was combined with administrative boundaries for Both Brazil and Costa Rica.  Each burned pixel includes an indication of the country and state of origin.   Also, for each region, overall statistics of the burns were calculated to determine the normal time of sugarcane burning.  In addition to the actual doy for the burns, the offset from this average time is also reported.  This can help determine burns not consistent with sugarcane harvesting.
 
 
 
