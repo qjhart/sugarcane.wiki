@@ -40,5 +40,6 @@ The tabular format shows for each field, how many pixels overlap that field, and
 
 The burned fields data is basically equivalent to the summary table provided.
 
-## Yearly Field Burn Maps
+
+
 
