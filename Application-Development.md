@@ -1,20 +1,44 @@
 # Methodology Overview
 
-* Get Field List
-* Verify the fields are correct
-* Get a map of what was burned
-* Determine which fields were burned
-* Summarize the total number of fields
-* Compare to reported values
-* Adjust appropriately
+The methodology for developing the sugarcane field burn maps is quite simple, and based almost exclusively on an existing MODIS product, the MODIS Burned area product (MCD45A1), along with the locations of the sugarcane fields as provided to the application.  These data are compared, to determine the overlapping regions, and therefore give an indication of when and where field burning has occurred.
+
+The primary work for this project has been to build an automated system to do this processing on a case by case basis for new sets for fields as supplied to the application.  Most of the processing is performed in a PostGIS database.
 
 ## MODIS MCD45A1 Product
 
-The MODIS Burned area product (MCD45A1) describes the day that a particular pixel was burned throughout the year.  In addition to the burn date, the product includes: a qualitative estimate of the confidence of the pixel; how many passes were detected;  a coarse classification of the land cover type of pixel (including cloud cover);  and an indication of how long during each month clouds continuously obscured the surface.  The burned product determines fires by detecting rapid changes in bands most affected by burning vegetation.  The change compares with pixels are over the course of about 2 weeks, so areas under clouds can eventually be detected.   Changes are thresholded at a certain level, and there is not an estimate on the extent of the burning in the pixel.
+The [MODIS Burned area product (MCD45A1)](https://lpdaac.usgs.gov/products/modis_products_table/mcd45a1) is a monthly Level-3 gridded 500-meter product, that describes the day that a particular pixel was burned throughout the year. Fires are determined by detecting rapid changes in bands most affected by burning vegetation.  Pixels are compared over the course of about 2 weeks, so areas under clouds can eventually be detected.   Changes are compared to a certain threshold level, but this value is not reported and there is not an estimate on the extent of the burning in the pixel.  
 
-500m x 500m
-Daily Overpass
-SWIR vs. Red
-Compare temporally
-Monthly Product
-Get a product of day(s) pixel burned
+In addition to the burn date, the product includes supporting information regarding the detection and the underlying land cover for the pixel.
+
+Produced from both the Terra and Aqua MODIS-derived daily surface reflectance inputs, It provides varied quality assessment information and a single summary quality assessment score for each pixel.
+
+The algorithm incorporates a bidirectional reflectance distribution function (BRDF) model-based change detection for seasonal variations in the sun angle, and a statistical method for determining the probability of a changed or burned pixel.  Each monthly MCD45A1 product uses three months of daily reflectance data.
+
+## Processing
+
+Figure *M.1* shows an overview of the processing used to automate the sugarcane field burning.
+
+![Processing](https://docs.google.com/drawings/d/1PtmpvGwx_pQbLexxzQ2jsMwgoRkbcoaE0JJwZplFA7g/pub?w=960&h=720)
+
+The two inputs are the MCD45A1 products (on the right), and the field locations (upper left).  The output are the maps of burned area locations, (bottom left).
+
+MCD454A1 collection is a periodic event, where data for a number of MODIS tiles are checked, and if they are available, are downloaded from an FTP site.  The current requests spanned 5 different tiles.  These tiles are imported into a [Grass Database](http://grass.osgeo.org/) The grass database provides a good interactive platform for the data for testing and evaluation purposes.
+
+A new request comes to the system as a list of fields and their locations.  Although the original plan was for CARB to standardize a format for that input, the data as provided by the growers was often technically challenging enough that UC Davis assumed the role of standardizing the incoming field data. This included accommodations to the format, the type of geometry used, the identifier, and the coordinate system of the incoming data.  UC Davis would verify the incoming data, and modify as appropriate.  The automated system supports incoming data as either ESRI shapefiles or KML files. 
+
+From those inputs, a buffer is added to each field of about half the width of a MODIS pixel, and then overlapping pixels are found by finding all pixels with a centroid in that buffered field location.
+
+The MCD45A1 rasters are then interrogated for their values at each of these locations.  This is done for every month in the timeframe of interest.  Inside the database, these monthly data are aggregated together.  The fields corresponding to any of the burned pixels are identified.  These data are then summarized and reported in both a tabular and map format. 
+
+The tabular format shows for each field, how many pixels overlap that field, and how many of them where burned, and then the particular days of burning for any pixel within the field.  The map format is a KML file that includes the following layers:
+
+* The input fields
+* The buffered fields
+* All overlapping MODIS pixels
+* The burned pixels
+* The burned fields
+
+The burned fields data is basically equivalent to the summary table provided.
+
+## Yearly Field Burn Maps
+
