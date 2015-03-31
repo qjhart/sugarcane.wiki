@@ -77,41 +77,39 @@ specifically Landsat 8, does.  The decision was made to move forward
 by examining the feasibility of a Landsat 8 based product, comparing
 it to the existing methodology.
 
-## *2015-01-10 thru 2015-01-31*
+## *2015-01-01 thru 2015-03-31*
 
 The major task categories for this period was a further investigation
 into the cloud based computing algorithm.  Processing using
 cloud-based image analysis tools requires preparation of the input
 data for the processing, as well as development of the algorithms in
-the native processing environment.  We have started creating the input
+the native processing environment.  We created the input
 files, and using small example proof of concept workspaces.
 
 ### Automated Report Generation
 
-There were no report requests for this timeframe.
-
+Date | Identifier | Producer | Field | Data | Notes
+ --- | --- | --- | --- | --- | --- |
+ 1/29/2015 | jalles_machado | Jalles Machado | Giaos | delivered | 
 
 ### Burn Summary Maps
 
-Complete 2014 Burn Summary maps is pending on completion of the MODIS
-MCD45A1 Burn product for the completion of the 2014 Burn area
-summaries.
+We completed the 2014 Burn Summary maps from the MODIS
+MCD45A1 Burn product.
 
 #### Deliverables
 
 * MCD45A1 data for tiles h12v10, h12v11, h13v11, h13v10, h09v07 were
-  downloaded and verified through November 2014.
+  downloaded and verified through December 2014.
+* 2014 (and a revised 2013, 2012, and 2011) Burn Area summary was delivered.  At ARB request, these were divided into smaller regions.
   
 ### Evaluation Support
 
-No specialized evaluation support was requested for this timeframe.
-
+We delivered an evaluation report for the Jalles Machado Region
 
 ### Cloud Based Processing Evaluation
 
-We started the development of a Landsat 8 proof of concept for burn
-area evaluation.  This methodology focuses on use of the [Burned Area
-Classification][barc].
+We finalized the Landsat 8 proof of concept for burn area evaluation.  
 
 Detecting burns within vegetation areas takes advantage of the large
 spectral differences between green vegetation and burned vegetation,
@@ -119,59 +117,17 @@ especially in the near and short infrared regions.
 
 ![Spectral Response to Fire](images/barc_spectral_response.png)
 
-This month was focused on the development of input data sets for the
-processing, and developing small proof of concept workspaces for the
-procedures.
+We also developed of input data sets for the processing, and developed comparisons to the MCD45A! burned area product.
 
 #### Deliverables
 
-* Preliminary Proof of Concept scripts in earthengine workspace
+* Proof of Concept scripts in earthengine workspace
 * Development of input polygons for processing in Earth Engine,
-* covering areas of Brazil and Costa Rica Development of input
-* polygons for the example farms to be used in the processing.
+* Covering areas of Brazil and Costa Rica Development of input
+* Polygons for the example farms to be used in the processing.
 
 [barc]: http://wiki.landscapetoolbox.org/doku.php/remote_sensing_methods:burned_area_reflectance_classification_barc
 
-## *2015-02-01 thru 2015-02-28*
+## Final Report
 
-Major task categories for this time frame included automated report
-generation, including the processing for a new region, Costa Rica.
-This included modifications to the overall processing with the addition
-of new MODIS tiles.
-
-### Automated Report Generation
-
-#### Deliverables
-
-
-Date | Identifier | Producer | Field | Data | Notes
- --- | --- | --- | --- | --- | --- |
-
-
-### Burn Summary Maps
-
-Complete 2014 Burn Summary maps is pending on completion of the MODIS
-MCD45A1 Burn product for the completion of the 2014 Burn area
-summaries.
-
-#### Deliverables
-
-* MCD45A1 data for tiles h12v10, h12v11, h13v11, h13v10, h09v07 were
-  downloaded and verified through September 2014.
-  
-### Evaluation Support
-
-No specialized evaluation support was requested for this timeframe.
-
-
-### Cloud Based Processing Evaluation
-
-We started the evaulation process of using Google Earth Engine, as a
-cloud based processing methodology for burn area detection.
-Evaluation of the product identified that currently the MODIS MCD45A1
-product does not exist in that environment, while Landsat,
-specifically Landsat 8, does.  The decision was made to move forward
-by examining the feasibility of a Landsat 8 based product, comparing
-it to the existing methodology.
-
-#### Deliverables
+We prepared and delivered the draft final report.
